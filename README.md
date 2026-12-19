@@ -28,3 +28,11 @@ Blind Assist v6 est un prototype d'aide visuelle assistive, publié gratuitement
 Publié gratuitement comme sadaqa jariya. Partagez-le librement pour aider autrui, en gardant cet avertissement sur les limites du prototype.
 
 Que ce petit effort soit accepté et profite à celles et ceux qui en ont besoin.
+
+## English
+
+Blind Assist v6 is a free prototype (sadaqa) that describes nearby objects aloud in 4 languages: Arabic, English, French and Spanish. It does not replace a white cane or a guide.
+
+## العربية
+
+Blind Assist v6 نموذج مجاني (صدقة) يصف الأشياء القريبة بصوت مسموع بأربع لغات: العربية والإنجليزية والفرنسية والإسبانية. لا يعوض العصا البيضاء ولا المرافق.
